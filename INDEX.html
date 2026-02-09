@@ -1,0 +1,119 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Explora Mundo - Agencia de Viajes</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Encabezado con logo -->
+
+    <header class="hero">
+       <!-- Video de fondo -->
+            <video autoplay muted loop playsinline class="video-bg">
+                 <source src="Playa.mp4" type="video/mp4">
+                   Tu navegador no soporta video HTML5
+            </video>
+
+       <!-- Capa oscura para mejor lectura -->
+         <div class="overlay"></div>
+
+       <!-- Contenido del header -->
+        <div class="hero-content">
+            <a href="index.html" class="logo-link">
+  <img src="Explora_Logo.png" alt="Logo Explora el Mundo" class="logo">
+</a>
+
+        </div>
+    </header>
+
+
+  <!-- Galería de Hoteles -->
+  <section class="hoteles">
+    <h2>Hoteles Roatan</h2>
+    <div class="hotel-grid">
+
+      <div class="hotel" onclick="abrirGaleria('hotel1.html')">
+        <img src="hotel1_logo.png" alt="Hotel 1">
+        <p>Tarifas desde $369</p>
+      </div>
+
+      <div class="hotel" onclick="abrirGaleria('hotel2.html')">
+            <img src="hotel6_logo.png" alt="Hotel 2">
+            <p>Tarifas desde $369</p>
+      </div>
+
+      <div class="hotel" onclick="abrirGaleria('hotel3.html')">
+        <img src="hotel2_logo.png" alt="Hotel 2">
+        <p>Tarifas desde $451</p>
+      </div>
+
+      <div class="hotel" onclick="abrirGaleria('hotel4.html')">
+            <img src="hotel3_logo.png" alt="Hotel 2">
+            <p>Tarifas desde $462</p>
+      </div>
+
+      <div class="hotel" onclick="abrirGaleria('hotel5.html')">
+            <img src="hotel4_logo.png" alt="Hotel 2">
+            <p>Tarifas desde $481</p>
+      </div>
+
+      <div class="hotel" onclick="abrirGaleria('hotel6.html')">
+           <img src="hotel5_logo.jpg" alt="Hotel 2">
+           <p>Tarifas desde $495</p>
+      </div>
+
+      <div class="hotel" onclick="abrirGaleria('hotel7.html')">
+             <img src="hotel7_logo.png" alt="Hotel 2">
+             <p>Tarifas desde $284</p>
+      </div>
+      
+      <div class="hotel" onclick="abrirGaleria('hotel8.html')">
+             <img src="hotel8_logo.webp" alt="Hotel 2">
+             <p>Tarifas desde $229</p>
+      </div>
+    </div>
+
+    <h2><br>Hoteles en Tela</h2>
+    <div class="hotel-grid">
+      <div class="hotel" onclick="abrirGaleria('hotel9.html')">
+           <img src="hotel9_logo.png" alt="Hotel 2">
+           <p>Tarifas desde $280</p>
+      </div>
+
+      <div class="hotel" onclick="abrirGaleria('hotel10.html')">
+              <img src="hotel10_logo.webp" alt="Hotel 2">
+              <p>Tarifas desde $284</p>
+      </div>
+
+      <div class="hotel" onclick="abrirGaleria('hotel11.html')">
+               <img src="hotel13_logo.webp" alt="Hotel 2">
+               <p>Indura Beach</p>
+      </div>
+    </div>
+
+       <h2><br>Hoteles en La Ceiba</h2>
+        <div class="hotel-grid">
+          <div class="hotel" onclick="abrirGaleria('hotel12.html')">
+               <img src="hotel11_logo.png" alt="Hotel 2">
+               <p>Tarifas desde $169</p>
+          </div>
+        </div>
+    </div>   
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 Explora el Mundo. Todos los derechos reservados.</p>
+    <p>Dirección: 10 calle 11 avenida Bo. Paz Barahona, San Pedro Sula, Cortes Honduras</p>
+    <p>Horario: Lunes a Viernes 8:00 AM - 5:30 PM <br> Sabados 8:00 AM - 2:00 PM</p>
+    <div class="redes">
+      <a href="https://facebook.com/ExploraMundoHN">Facebook</a> | <a href="https://instagram.com/ExploraMundoHN">Instagram</a> | <a href="https://tiktok.com/@ExploraMundoHN">TikTok</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
